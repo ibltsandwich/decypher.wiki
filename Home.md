@@ -1,1 +1,1 @@
-Welcome to the decypher wiki!
+Welcome to the Decypher wiki!
