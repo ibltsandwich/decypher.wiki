@@ -74,3 +74,37 @@
 * `song_id` references `song`
 * index on `user_id`
 * index on `song_id`
+
+***
+
+## `comments`
+|column name      |data type|details              |
+|---              |:-:      |--:                  |
+|`id`             |integer  |not null, primary key|
+|`body`           |string   |not null             |
+|`user_id`        |integer  |not null             |
+|`song_id`        |integer  |not null             |
+|`created_at`     |timestamp|not null             |
+|`updated_at`     |timestamp|not null             |
+
+* `user_id` references `user`
+* `song_id` references `song`
+* index on `user_id`
+* index on `song_id`
+
+
+***
+
+## `upvotes`
+|column name      |data type|details              |
+|---              |:-:      |--:                  |
+|`id`             |integer  |not null, primary key|
+|`user_id`        |integer  |not null             |
+|`annotation_id`  |integer  |not null             |
+|`created_at`     |timestamp|not null             |
+|`updated_at`     |timestamp|not null             |
+
+* `user_id` references `user`
+* `annotation_id` references `annotations`
+* index on `user_id`
+* index on `annotation_id`
