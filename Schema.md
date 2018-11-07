@@ -101,8 +101,6 @@
 |`id`             |integer  |not null, primary key|
 |`user_id`        |integer  |not null             |
 |`annotation_id`  |integer  |not null             |
-|`created_at`     |timestamp|not null             |
-|`updated_at`     |timestamp|not null             |
 
 * `user_id` references `user`
 * `annotation_id` references `annotations`
