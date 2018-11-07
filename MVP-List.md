@@ -15,13 +15,18 @@
 ### 4. Tracks
 * Pages for tracks that contain album info, artist info and lyrics
 * Also holds annotations on the lyrics
+* Music player on the page that can play a snippet of the song
 
 ### 5. Annotations
-* Will exist on the lyrics
-
+* Exists on track pages in the lyrics
+* Belongs to users and has upvotes
 
 ### 6. Comments
+* Exists on bottom of the track page
+* Belongs to users
+
 ### 7. Upvotes
+* Users can upvote annotations
 
 # Bonus
 ### 8. Bonus: Tags
