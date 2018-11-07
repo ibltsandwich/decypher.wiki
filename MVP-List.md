@@ -12,5 +12,4 @@
 
 # Bonus
 ### 8. Bonus: Tags
-### 9
-. Bonus: Search
+### 9. Bonus: Search
