@@ -38,7 +38,7 @@
 |`created_at`     |timestamp|not null             |
 |`updated_at`     |timestamp|not null             |
 
-* `artist_id` references `artist`
+* `artist_id` references `artists`
 * index on `artist_id`
 
 ***
@@ -53,8 +53,8 @@
 |`created_at`     |timestamp|not null             |
 |`updated_at`     |timestamp|not null             |
 
-* `artist_id` references `artist`
-* `album_id` references `album`
+* `artist_id` references `artists`
+* `album_id` references `albums`
 * index on `artist_id`
 * index on `album_id`
 
@@ -80,12 +80,12 @@
 |`id`             |integer  |not null, primary key|
 |`body`           |string   |not null             |
 |`user_id`        |integer  |not null             |
-|`song_id`        |integer  |not null             |
+|`lyric_id`        |integer  |not null             |
 |`created_at`     |timestamp|not null             |
 |`updated_at`     |timestamp|not null             |
 
-* `user_id` references `user`
-* `song_id` references `song`
+* `user_id` references `users`
+* `lyric_id` references `lyrics`
 * index on `user_id`
 * index on `song_id`
 
@@ -101,8 +101,8 @@
 |`created_at`     |timestamp|not null             |
 |`updated_at`     |timestamp|not null             |
 
-* `user_id` references `user`
-* `song_id` references `song`
+* `user_id` references `users`
+* `song_id` references `songs`
 * index on `user_id`
 * index on `song_id`
 
@@ -116,7 +116,7 @@
 |`user_id`        |integer  |not null             |
 |`annotation_id`  |integer  |not null             |
 
-* `user_id` references `user`
+* `user_id` references `users`
 * `annotation_id` references `annotations`
 * index on `user_id`
 * index on `annotation_id`
