@@ -49,7 +49,7 @@
 |`id`             |integer  |not null, primary key|
 |`name`           |string   |not null             |
 |`artist_id`      |integer  |not null             |
-|`album_id`       |integer  |not null             |
+|`album_id`       |integer  |optional             |
 |`created_at`     |timestamp|not null             |
 |`updated_at`     |timestamp|not null             |
 
@@ -80,7 +80,7 @@
 |`id`             |integer  |not null, primary key|
 |`body`           |string   |not null             |
 |`user_id`        |integer  |not null             |
-|`lyric_id`        |integer  |not null             |
+|`lyric_id`       |integer  |not null             |
 |`created_at`     |timestamp|not null             |
 |`updated_at`     |timestamp|not null             |
 
@@ -92,19 +92,18 @@
 ***
 
 ## `comments`
-|column name      |data type|details              |
-|---              |:-:      |--:                  |
-|`id`             |integer  |not null, primary key|
-|`body`           |string   |not null             |
-|`user_id`        |integer  |not null             |
-|`song_id`        |integer  |not null             |
-|`created_at`     |timestamp|not null             |
-|`updated_at`     |timestamp|not null             |
+|column name       |data type|details              |
+|---               |:-:      |--:                  |
+|`id`              |integer  |not null, primary key|
+|`body`            |string   |not null             |
+|`commentable_id`  |integer  |not null             |
+|`commentable_type`|string   |not null             |
+|`created_at`      |timestamp|not null             |
+|`updated_at`      |timestamp|not null             |
 
 * `user_id` references `users`
 * `song_id` references `songs`
-* index on `user_id`
-* index on `song_id`
+* index on `[:commentable_id, :commentable_type]`
 
 
 ***
@@ -113,8 +112,8 @@
 |column name      |data type|details              |
 |---              |:-:      |--:                  |
 |`id`             |integer  |not null, primary key|
-|`user_id`        |integer  |not null             |
-|`annotation_id`  |integer  |not null             |
+|`upvotable_id`   |integer  |not null             |
+|`upvotable_type` |string   |not null             |
 
 * `user_id` references `users`
 * `annotation_id` references `annotations`
