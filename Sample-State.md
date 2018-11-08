@@ -1,4 +1,4 @@
-    Hi Brian. I'm unsure about this:
+
     {
         entities: {
           artists: {
