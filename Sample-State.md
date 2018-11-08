@@ -53,22 +53,32 @@
             3: {
              id: 3,
              username: "im_a_rap_genius",
+             annotationIds: [2]
+             commentIds: []
             },
             4: {
              id: 4,
              username: "turnDownForHwat",
+             annotationIds: [1]
+             commentIds: []
             },
             8: {
              id: 8,
              username: "im_a_mod",
+             annotationIds: [3]
+             commentIds: []
             }
             11: {
              id: 11,
              username: "trueBanana",
+             annotationIds: []
+             commentIds: [1]
             }
             15: {
              id: 15,
              username: "fakeBanana",
+             annotationIds: []
+             commentIds: [2]
             }
           },
           comments: {
