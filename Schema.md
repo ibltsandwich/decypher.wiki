@@ -101,8 +101,7 @@
 |`created_at`      |timestamp|not null             |
 |`updated_at`      |timestamp|not null             |
 
-* `user_id` references `users`
-* `song_id` references `songs`
+* `commentable_id`, `commentable_type` indicates a polymorphic association (to `songs`, `annotations`, and `comments`)
 * index on `[:commentable_id, :commentable_type]`
 
 
@@ -115,7 +114,5 @@
 |`upvotable_id`   |integer  |not null             |
 |`upvotable_type` |string   |not null             |
 
-* `user_id` references `users`
-* `annotation_id` references `annotations`
-* index on `user_id`
-* index on `annotation_id`
+* `upvotable_id`, `upvotable_type` indicates a polymorphic association (to `annotations` and `comments`)
+* index on `[:upvotable_id, :upvotable_type]`
