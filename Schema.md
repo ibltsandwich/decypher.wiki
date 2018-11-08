@@ -60,6 +60,20 @@
 
 ***
 
+## `lyrics`
+|column name      |data type|details              |
+|---              |:-:      |--:                  |
+|`id`             |integer  |not null, primary key|
+|`body`           |string   |not null             |
+|`song_id`        |integer  |not null             |
+|`created_at`     |timestamp|not null             |
+|`updated_at`     |timestamp|not null             |
+
+* `song_id` references `songs`
+* index on `song_id`
+
+***
+
 ## `annotations`
 |column name      |data type|details              |
 |---              |:-:      |--:                  |
