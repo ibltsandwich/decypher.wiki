@@ -102,4 +102,13 @@
              annotationId: 1
             }
           }
+         }
+       ui: {
+             loading: true/false
+         },
+       errors: {
+             login: ["Incorrect username/password combination"],
+             annotationForm: ["Annotation can't be blank", "You must be logged in to submit an annotation"],
+         },
+       session: { currentUserId: 18 }
     }
