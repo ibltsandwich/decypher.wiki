@@ -86,12 +86,14 @@
             1: {
              id: 1,
              body: "He's not a true banana",
-             userId: 11
+             userId: 11,
+             songId: 1
             }
             2: {
              id: 2,
              body: "this is NOT a song aboutt bananas!"
              userId: 15
+             songId: 1
             }
           }
           upvotes: {
