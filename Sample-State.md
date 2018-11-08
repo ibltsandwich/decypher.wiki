@@ -42,12 +42,14 @@
              body: "It is his duty to make people aware of the dangers of bananas through his music",
              userId: 3,
              lyricId: 1
+             upvotes: 1
             },
             3: {
              id: 3,
              body: "These are just sample lyrics",
              userId: 8,
              lyricId: 1
+             upvotes: 10
             },
           }
           users: {
@@ -88,18 +90,14 @@
              body: "He's not a true banana",
              userId: 11,
              songId: 1
+             upvotes: 2
             }
             2: {
              id: 2,
              body: "this is NOT a song aboutt bananas!"
              userId: 15
              songId: 1
-            }
-          }
-          upvotes: {
-            1: {
-             userId: 15
-             annotationId: 1
+             upvotes: 1
             }
           }
          }
