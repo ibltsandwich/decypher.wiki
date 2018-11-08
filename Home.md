@@ -4,8 +4,8 @@ Welcome to the Decypher wiki!
 
 [Frontend Routes](https://github.com/ibltsandwich/decypher/wiki/Frontend-Routes)
 
-[MVP List](https://github.com/ibltsandwich/decypher/wiki/MVP-List)
+[MVP List](https://github.com/ibltsandwich/decypher/wiki/MVP-List) (Added potential deadlines)
 
-**[Sample State](https://github.com/ibltsandwich/decypher/wiki/Sample-State)**
+**[Sample State](https://github.com/ibltsandwich/decypher/wiki/Sample-State)** (*Updated*)
 
-[Schema](https://github.com/ibltsandwich/decypher/wiki/Schema)
+[Schema](https://github.com/ibltsandwich/decypher/wiki/Schema) (Updated with lyrics table)
