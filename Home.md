@@ -6,6 +6,6 @@ Welcome to the Decypher wiki!
 
 [MVP List](https://github.com/ibltsandwich/decypher/wiki/MVP-List) (Added potential deadlines)
 
-[Sample State](https://github.com/ibltsandwich/decypher/wiki/Sample-State)** (*Updated*)
+[Sample State](https://github.com/ibltsandwich/decypher/wiki/Sample-State) (Sample States)
 
 [Schema](https://github.com/ibltsandwich/decypher/wiki/Schema) (Updated with lyrics table)
