@@ -1,1 +1,2 @@
-Wat
+HTML: 
+* `GET /`: `StaticPagesController#root`
