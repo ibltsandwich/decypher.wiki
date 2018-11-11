@@ -16,7 +16,7 @@
 * `DELETE /api/artists/:id` - delete artist
 
 ### `albums`
-* `GET /api/albums` - retrieves list of artist's albums
+* `GET /api/albums` - retrieves list of all albums
 * `GET /api/albums/:id` - retrieve single album
 * `POST /api/albums` - create a new album
 * `PATCH /api/albums/:id` - edit album
@@ -34,3 +34,23 @@
 * `POST /api/songs/:id/lyrics` - create new lyrics for a song
 * `PATCH /api/songs/:id/lyrics/:id` - edit a song's lyrics
 * `DELETE /api/songs/:id/lyrics/:id` - delete a song's lyrics
+
+### `annotations`
+* `GET /api/lyrics/:id/annotations/:id` - retrieve single annotation for a segment of lyrics
+* `POST /api/lyrics/:id/annotations` - create annotation
+* `PATCH /api/lyrics/:id/annotations/:id` - edit annotation
+* `DELETE /api/lyrics/:id/annotations/:id` - delete annotation
+
+### `comments`
+* `GET /api/songs/:id/comments` - retrieve all comments for a song
+* `GET /api/annotations/:id/comments` - retrieve all comments for an annotation
+* `POST /api/songs/:id/comments` - post comment to song page
+* `POST /api/annotations/:id/comments` - post comment to annotation
+* `DELETE /api/songs/:id/comments/:id` - delete song page comment
+* `DELETE /api/annotations/:id/comments/:id` - delete annotation comment
+
+### `upvotes`
+* `GET /api/annotations/:id/upvotes` - retrieve all upvotes for a song
+* `GET /api/comments/:id/upvotes` - retrieve all upvotes for an annotation
+* `POST /api/annotations/:id/upvotes` - upvote/downvote an annotation
+* `POST /api/comments/:id/upvotes` - upvote/downvote a comment
