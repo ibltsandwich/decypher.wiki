@@ -13,7 +13,7 @@ Routes:
         * `FeaturedStoriesItem`
     * `/#top-songs`
         * `TopSongsIndex`
-        * `TopSongsItem
+        * `TopSongsItem`
     * `/#community`
         * `UserList`
         * `UserListItem`
